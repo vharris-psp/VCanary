@@ -1,0 +1,6 @@
+project: VCanary
+environments: {dev: {role: development, mode: dotnet}}
+schema: vt-project/v1
+type: library
+app_project: VCanary.csproj
+...
