@@ -10,4 +10,4 @@
     <ProjectReference Include=".vt/sdk/dotnet/src/Vt.ProjectSdk/Vt.ProjectSdk.csproj" />
   </ItemGroup>
 
-<ItemGroup><Compile Remove="tests/**/*.cs" /></ItemGroup></Project>
+<ItemGroup><Compile Remove="tests/**/*.cs" /></ItemGroup><ItemGroup><Compile Remove="VCanary.VtCanary/**/*.cs" /></ItemGroup></Project>
